@@ -11,6 +11,12 @@ See https://code.google.com/p/vldocking/ for more information.
 
 ## So what's new?
 
+**3.0.13**
+* Fix: Do not apply VLButtonUI to toolbar buttons if button is a JMenu instance.
+
+**3.0.12**
+* Java 11 required
+
 **3.0.9**
 * #2: Flash the TitleBar is broken
 
