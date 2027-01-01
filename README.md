@@ -162,7 +162,7 @@ default, so this works without a GPG key present.
 If you ever want to abandon a staged release instead of publishing it:
 
 ```bash
-mvn njord:drop -Dstore=release-xxx
+mvn njord:drop -Dnjord.store=release-xxx
 ```
 
 ## Notes

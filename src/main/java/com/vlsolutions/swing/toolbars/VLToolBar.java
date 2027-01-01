@@ -34,6 +34,7 @@ import java.awt.event.MouseMotionListener;
 import javax.swing.AbstractButton;
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
+import javax.swing.JMenu;
 import javax.swing.JPanel;
 import javax.swing.JSeparator;
 import javax.swing.JToolBar;
@@ -167,7 +168,7 @@ public class VLToolBar extends JPanel {
 
     /** Adds a new button to this toolbar */
     public Component add(AbstractButton button) {
-        if (useCustomUI) {
+        if (useCustomUI && !(button instanceof JMenu)) {
             installButtonUI(button);
         }
 
