@@ -50,7 +50,7 @@ Changes introduced by cmadsen/vldocking:
 <dependency>
 	<groupId>org.bidib.jbidib.com.vldocking</groupId>
 	<artifactId>vldocking</artifactId>
-	<version>3.0.9</version>
+	<version>3.0.13</version>
 </dependency>
 ```
 
@@ -59,7 +59,7 @@ Changes introduced by cmadsen/vldocking:
 Just add this to your `build.gradle` file's `dependencies` block:
 
 ```
-compile 'org.bidib.jbidib.com.vldocking:vldocking:3.0.9'
+compile 'org.bidib.jbidib.com.vldocking:vldocking:3.0.13'
 ```
 
 VLDocking, the swing docking framework

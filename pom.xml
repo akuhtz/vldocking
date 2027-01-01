@@ -3,7 +3,7 @@
 
 	<groupId>org.bidib.jbidib.com.vldocking</groupId>
 	<artifactId>vldocking</artifactId>
-	<version>3.0.13</version>
+	<version>3.0.14-SNAPSHOT</version>
 	<packaging>jar</packaging>
 	<url>https://github.com/akuhtz/vldocking.git</url>
 
